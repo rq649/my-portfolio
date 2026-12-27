@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A student portfolio focused on business, youth development, leadership, and learning.">
+<title>Student Portfolio | Future in Business & Impact</title>
+<style>
+:root{--navy:#101b35;--blue:#5577f2;--ink:#172033;--muted:#687287;--paper:#f7f8fc;--line:#e6e9f1;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;background:rgba(247,248,252,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--blue)}
+.links{display:flex;gap:25px;font-size:.9rem;color:var(--muted)}.links a:hover{color:var(--blue)}
+.hero{padding:95px 0 85px;background:linear-gradient(135deg,#101b35 0%,#1b2d55 65%,#263f7a 100%);color:white;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:45px;align-items:center}
+.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.18em;color:#aebeff;font-weight:700}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.06em;margin:18px 0}
+.hero p{max-width:620px;color:#d5dced;font-size:1.1rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 19px;border-radius:999px;font-weight:700;font-size:.9rem;display:inline-block}
+.primary{background:#fff;color:var(--navy)}.secondary{border:1px solid #65769c;color:white}
+.orbit{height:270px;width:270px;border:1px solid #6174a4;border-radius:50%;display:grid;place-items:center;margin:auto;position:relative}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #52658f;border-radius:50%}.orbit:before{inset:28px}.orbit:after{inset:58px}
+.orbit-inner{z-index:1;text-align:center}.orbit-inner strong{font-size:3.2rem;display:block;letter-spacing:-.08em}.orbit-inner span{font-size:.72rem;letter-spacing:.15em;color:#c5d0ed;text-transform:uppercase}
+section{padding:78px 0}.section-head{max-width:700px;margin-bottom:34px}.kicker{color:var(--blue);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.05em;line-height:1.15;margin:10px 0 15px} .section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 30px rgba(20,35,70,.03)}
+.card .num{font-size:.75rem;color:var(--blue);font-weight:800;letter-spacing:.12em}.card h3{margin:12px 0 8px;font-size:1.15rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.statement{background:var(--navy);color:white;border-radius:24px;padding:30px}.statement p{font-size:1.25rem;line-height:1.5}.statement small{color:#bdc9e8}
+.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.pill{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 13px;font-size:.83rem;color:#4e5a70}
+.timeline{border-left:2px solid var(--line);padding-left:22px}.timeline-item{position:relative;margin:0 0 25px}.timeline-item:before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;background:var(--blue);border-radius:50%}.timeline-item h3{margin:0 0 4px}.timeline-item p{margin:0;color:var(--muted)}
+.cta{background:#edf1ff;border:1px solid #dce4ff;border-radius:25px;padding:35px;display:flex;justify-content:space-between;gap:25px;align-items:center}.cta h2{font-size:2rem;margin:0}.cta p{color:var(--muted);margin:8px 0 0}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.links{gap:12px;font-size:.78rem}.hero-grid,.about-grid{grid-template-columns:1fr}.orbit{height:210px;width:210px}.cards{grid-template-columns:1fr}.hero{padding:70px 0}.cta{display:block}.cta .btn{margin-top:20px}}
+@media(max-width:470px){.links a:nth-child(2),.links a:nth-child(4){display:none}nav{height:62px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">STUDENT<span>.</span>PORTFOLIO</a>
+<div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#activities">Activities</a><a href="#vision">Vision</a></div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Student • Business & Social Impact</div>
+<h1>Curious mind.<br>Purposeful action.</h1>
+<p>I’m a student exploring business management, leadership, and youth development. I’m interested in turning ideas into thoughtful projects that create meaningful value for my community.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#about">Get to know me</a></div>
+</div>
+<div class="orbit"><div class="orbit-inner"><strong>01</strong><span>Learn · Lead · Impact</span></div></div>
+</div></section>
+
+<section id="about"><div class="wrap about-grid">
+<div class="statement"><div class="eyebrow">A little about me</div><p>“I believe that leadership begins with curiosity—and becomes meaningful when it helps other people grow.”</p><small>Personal guiding principle</small></div>
+<div><div class="kicker">About me</div><h2>Building skills with intention.</h2>
+<p>I’m developing my academic interests and practical skills with a long-term goal of studying business management. I enjoy collaborative activities, intellectual challenges, and exploring how young people can create positive change.</p>
+<p>This portfolio is a living record of my learning, projects, and progress. I aim to present my work honestly, reflect on what I learn, and improve through feedback.</p>
+<div class="skill-list"><span class="pill">Business Management</span><span class="pill">Youth Development</span><span class="pill">Communication</span><span class="pill">Teamwork</span><span class="pill">Critical Thinking</span><span class="pill">English Learning</span></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap"><div class="section-head"><div class="kicker">Selected work</div><h2>Ideas in progress.</h2><p>Projects should show the problem, the action taken, and the real outcome. Replace these starter cards with your verified work as it develops.</p></div>
+<div class="cards">
+<article class="card"><div class="num">PROJECT 01 · IN DEVELOPMENT</div><h3>Youth Development Initiative</h3><p>A planned community-focused initiative designed to help young people access learning opportunities, build skills, and collaborate. Add the project name, launch date, team, and measurable results once confirmed.</p></article>
+<article class="card"><div class="num">PROJECT 02 · EVENT</div><h3>Collaborative Quiz & Knowledge Event</h3><p>Describe your role in organizing or participating in a team knowledge event. Include the format, responsibilities, participants, and evidence of impact—only where accurate.</p></article>
+<article class="card"><div class="num">PROJECT 03 · ADD YOUR WORK</div><h3>Community Learning Project</h3><p>Use this space for a completed activity such as peer learning, volunteering, educational content, or a school initiative. Explain what you contributed and what changed.</p></article>
+</div></div></section>
+
+<section id="activities"><div class="wrap"><div class="section-head"><div class="kicker">Experience & growth</div><h2>Learning beyond the classroom.</h2><p>Show consistency and contribution—not just participation. Add dates and evidence when you have them.</p></div>
+<div class="timeline">
+<div class="timeline-item"><h3>Team-based intellectual activities</h3><p>Knowledge competitions, collaborative problem-solving, and event participation. Add your exact role and outcomes.</p></div>
+<div class="timeline-item"><h3>Volunteering & networking</h3><p>Community events and opportunities to learn from others. Record what you contributed and skills developed.</p></div>
+<div class="timeline-item"><h3>Academic development</h3><p>Ongoing English, mathematics, and university preparation. Add confirmed certificates, scores, or milestones here.</p></div>
+</div></div></section>
+
+<section id="vision"><div class="wrap"><div class="cta"><div><div class="kicker">My vision</div><h2>Learn to lead. Lead to contribute.</h2><p>My goal is to grow into a thoughtful business leader who creates opportunities and supports communities.</p></div><a class="btn primary" href="mailto:your.email@example.com">Contact me ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Student Portfolio</span><span>Made with purpose · Updated as I grow</span></div></footer>
+</body>
+</html>
