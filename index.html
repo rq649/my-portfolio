@@ -1,1 +1,136 @@
-student_portfolio_website.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rozimuhammad | Portfolio</title>
+<style>
+* {margin:0;padding:0;box-sizing:border-box}
+body {
+  font-family: Arial, sans-serif;
+  background:#0b1120;
+  color:white;
+}
+header {
+  padding:25px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {color:#38bdf8;font-size:25px;font-weight:bold}
+nav a {
+  color:white;text-decoration:none;
+  margin-left:20px;
+}
+.hero {
+  min-height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:60px 12%;
+}
+.hero h1 {font-size:55px;margin:15px 0}
+.hero h1 span {color:#38bdf8}
+.hero p {color:#b8c2d6;line-height:1.8;max-width:600px}
+.tag {color:#38bdf8;font-size:18px}
+.btn {
+  display:inline-block;
+  margin-top:25px;
+  padding:14px 25px;
+  background:#38bdf8;
+  color:#07111f;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+  width:fit-content;
+}
+section {padding:60px 12%}
+h2 {font-size:32px;margin-bottom:25px;color:#38bdf8}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.card {
+  background:#172238;
+  padding:25px;
+  border-radius:12px;
+  border:1px solid #293750;
+}
+.card h3 {margin-bottom:12px}
+.card p {color:#b8c2d6;line-height:1.6}
+footer {
+  text-align:center;
+  padding:30px;
+  color:#9ca3af;
+}
+@media(max-width:600px) {
+  header {flex-direction:column;gap:20px}
+  nav a {margin:5px;font-size:13px}
+  .hero h1 {font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ROZIMUHAMMAD.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">STUDENT | FUTURE ENTREPRENEUR</div>
+  <h1>Hello, I'm <span>Rozimuhammad</span></h1>
+  <p>
+    I am a motivated student passionate about business,
+    entrepreneurship, leadership and personal development.
+    I believe in learning, creating and making a positive impact.
+  </p>
+  <a href="#about" class="btn">Discover More →</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am interested in entrepreneurship, teamwork and innovation.
+  My goal is to develop my leadership skills and build meaningful projects.</p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="cards">
+    <div class="card"><h3>Leadership</h3><p>Teamwork and team management.</p></div>
+    <div class="card"><h3>Communication</h3><p>Connecting with people and sharing ideas.</p></div>
+    <div class="card"><h3>English</h3><p>Continuous language learning and improvement.</p></div>
+    <div class="card"><h3>Entrepreneurship</h3><p>Business ideas and creative thinking.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Volunteer Activities</h3>
+      <p>Participating in volunteering and community activities.</p>
+    </div>
+    <div class="card">
+      <h3>Leadership</h3>
+      <p>Developing teamwork and leadership experience.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Let's connect and share ideas!</p>
+  <a class="btn" href="https://t.me/">Telegram</a>
+</section>
+
+<footer>© 2026 Rozimuhammad. All Rights Reserved.</footer>
+
+</body>
+</html>
