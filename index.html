@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080D1B">
+<meta name="description" content="NEXORA — A global community where students learn, connect and grow together.">
 <title>NEXORA | Learn. Connect. Grow.</title>
 <style>
 * {margin:0;padding:0;box-sizing:border-box}
@@ -68,6 +70,46 @@ footer {
   header {flex-direction:column;gap:20px}
   nav a {margin:5px;font-size:13px}
   .hero h1 {font-size:38px}
+}/* NEXORA PROFESSIONAL DESIGN */
+
+:root {
+  --bg: #080D1B;
+  --card: #101A30;
+  --blue: #267BFF;
+  --text: #F5F7FF;
+  --muted: #9AA9C2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+a {
+  transition: 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--blue);
+  color: white;
 }
 </style>
 </head>
