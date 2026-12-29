@@ -315,6 +315,26 @@ img {
     background: #1e40af;
     transform: translateX(5px);
 }
+.language-switcher {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 12px 5%;
+}
+
+.language-switcher button {
+  background: #111c35;
+  color: white;
+  border: 1px solid #2563eb;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.language-switcher button:hover {
+  background: #2563eb;
+}
 </style>
 </head>
 <body>
@@ -328,6 +348,11 @@ img {
     <a href="#achievements">Achievements</a>
     <a href="#contact">Contact</a>
   </nav>
+  <div class="language-switcher">
+  <button onclick="setLanguage('en')">EN</button>
+  <button onclick="setLanguage('uz')">UZ</button>
+  <button onclick="setLanguage('ru')">RU</button>
+</div>
 </header>
 
 <div class="hero">
