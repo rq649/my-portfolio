@@ -556,6 +556,13 @@ img {
 </section>
 
 <footer>© 2026 Rozimuhammad. All Rights Reserved.</footer>
-
+<script>
+function setLanguage(lang) {
+  localStorage.setItem("nexoraLanguage", lang);
+  document.documentElement.lang = lang;
+}
+const savedLanguage = localStorage.getItem("nexoraLanguage") || "en";
+setLanguage(savedLanguage);
+</script>
 </body>
 </html>
