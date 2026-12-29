@@ -10,19 +10,31 @@
 * {margin:0;padding:0;box-sizing:border-box}
 body {
   font-family: Arial, sans-serif;
-  background:#0b1120;
+  background: radial-gradient(circle at top right, #142b50, #080d1b 65%);
   color:white;
 }
 header {
-  padding:25px 10%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+    padding: 25px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8, 13, 27, 0.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.15);
 }
 .logo {color:#38bdf8;font-size:25px;font-weight:bold}
 nav a {
-  color:white;text-decoration:none;
-  margin-left:20px;
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+    text-shadow: 0 0 12px #38bdf8;
 }
 .hero {
   min-height:80vh;
@@ -30,30 +42,49 @@ nav a {
   flex-direction:column;
   justify-content:center;
   padding:60px 12%;
+  animation: heroFade 1.2s ease;
+}
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 .hero h1 {font-size:55px;margin:15px 0}
 .hero h1 span {color:#38bdf8}
 .hero p {color:#b8c2d6;line-height:1.8;max-width:600px}
 .tag {color:#38bdf8;font-size:18px}
 .btn {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 14px 32px;
-  background: linear-gradient(135deg, #267BFF, #1454D1);
-  color: #FFFFFF;
-  text-decoration: none;
-  border-radius: 12px;
-  font-weight: 700;
-  width: auto;
-  box-shadow: 0 5px 25px rgba(38, 123, 255, 0.3);
-  transition: all 0.3s ease;
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #267bff, #38bdf8);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(38,123,255,0.25);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(56,189,248,0.4);
 }
 
 .btn:hover {
 transform: translateY(-3px);
 box-shadow: 0 8px 30px rgba(38, 123, 255, 0.5);
 }
-section {padding:60px 12%}
+section {
+    padding: 80px 12%;
+    scroll-margin-top: 80px;
+    transition: all 0.4s ease;
+}
 h2 {font-size:32px;margin-bottom:25px;color:#38bdf8}
 .cards {
   display:grid;
@@ -61,23 +92,65 @@ h2 {font-size:32px;margin-bottom:25px;color:#38bdf8}
   gap:20px;
 }
 .card {
-  background:#172238;
-  padding:25px;
-  border-radius:12px;
-  border:1px solid #293750;
+    background: linear-gradient(145deg, #172238, #101b30);
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #293750;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
 }
-.card h3 {margin-bottom:12px}
-.card p {color:#b8c2d6;line-height:1.6}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 30px rgba(56,189,248,0.15);
+}
+.card h3 {
+    color: #38bdf8;
+    font-size: 21px;
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+.card p {
+    color: #b8c2d6;
+    line-height: 1.8;
+    font-size: 15px;
+}
 footer {
   text-align:center;
   padding:30px;
   color:#9ca3af;
 }
-@media(max-width:600px) {
-  header {flex-direction:column;gap:20px}
-  nav a {margin:5px;font-size:13px}
-  .hero h1 {font-size:38px}
-}/* NEXORA PROFESSIONAL DESIGN */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
 
 :root {
   --bg: #080D1B;
